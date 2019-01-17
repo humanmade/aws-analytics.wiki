@@ -2,7 +2,10 @@ This document outlines the target goals & capabilities for this analytics packag
 
 ## Tech stack
 
-* Built on top of AWS Pinpoint
+* AWS Pinpoint
+  * Kinesis Data Firehose
+  * Elasticsearch
+  * S3 backup
 
 ## Goals
 
