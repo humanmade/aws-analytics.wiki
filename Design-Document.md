@@ -53,7 +53,9 @@ They have a type, and a value. For example `click` + `css selector`, or `scroll`
 * output `<span>` with data attributes around variant handler output?
 * use slow JS queries to scan page for variant instances?
 * time on page & scroll % need no specific HTML
-* what if it's lower level, eg. configuration data being tested?
+* what if it's lower level, eg. configuration data being tested? Custom test? Datalayer check?
+
+We could track everything or a lot, provides historical data then. This is how some analytics providers do it.
 
 #### Audiences & sharding
 
