@@ -71,3 +71,6 @@ Should a user who is already part of a test be allowed to be part of another tes
 * Multiple tests running together could have side effects on each other
 * Traffic is finite, if 33% are part of one test only two other tests could run at the same time
 
+### User interface
+
+This is a low-level tool but should provide some guidance on UI implementations, analysing data and reporting insights.
