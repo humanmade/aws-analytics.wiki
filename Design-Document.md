@@ -22,6 +22,7 @@ This module seeks to provide standard analytics tracking and the ability to prog
   * test against percentage of visitors
   * set end criteria eg. date or number of impressions
   * set conversion goal (eg. click)
+  * data querying convenience methods eg. get_conversions, get_insights
 
 ### Multivariate tests
 
